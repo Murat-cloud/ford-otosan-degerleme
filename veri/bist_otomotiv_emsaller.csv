@@ -1,6 +1,7 @@
 kod,sirket,fiyat,piyasa_degeri_mntl,fd_satis,fd_favok,fk,pd_dd,net_borc_favok,roe_yuzde
 FROTO,Ford Otosan,62.50,219319,0.41,7.71,7.10,1.12,2.56,10.07
 TOASO,Tofas Otomobil,276.00,138000,0.45,15.33,8.42,1.90,3.96,15.49
-OTKAR,Otokar,294.25,35310,1.53,9.99,,9.99,,-92.94
+OTKAR,Otokar,294.25,35310,1.53,,,9.99,,-92.94
 TTRAK,Turk Traktor,304.50,30470,0.75,15.43,,1.53,3.88,-3.94
-DOAS,Dogus Otomotiv,107.70,23694,0.22,5.25,,0.30,3.04,2.59
+DOAS,Dogus Otomotiv,107.70,23694,0.22,5.25,166.32,0.30,3.04,2.59
+KARSN,Karsan,6.46,5814,0.59,4.30,21.07,0.70,2.55,-6.62
